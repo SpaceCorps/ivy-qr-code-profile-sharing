@@ -65,6 +65,9 @@ namespace IvyQrCodeProfileSharing.Migrations
 
                     b.HasKey("Id");
 
+                    b.HasIndex("Email")
+                        .IsUnique();
+
                     b.ToTable("Profiles");
                 });
 #pragma warning restore 612, 618
